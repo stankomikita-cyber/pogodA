@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weather Pro</title>
+
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="weatherEffect"></div>
+
+<div class="container">
+
+<div class="searchBox">
+<input id="cityInput" placeholder="Введите город">
+<button onclick="searchWeather()">Поиск</button>
+<button onclick="getCurrentLocation()">📍</button>
+</div>
+
+<div id="currentWeather"></div>
+
+<h2>Почасовой прогноз</h2>
+<div id="hourly" class="hourly"></div>
+
+<h2>Прогноз на 7 дней</h2>
+<div id="daily" class="daily"></div>
+
+<div id="mapContainer">
+<iframe
+id="weatherMap"
+src="https://embed.windy.com/embed2.html?lat=48.45&lon=35.05&zoom=5&level=surface"
+frameborder="0">
+</iframe>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
